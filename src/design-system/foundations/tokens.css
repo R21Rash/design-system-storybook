@@ -1,0 +1,60 @@
+:root {
+  /* Colors */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-secondary: #111827;
+  --color-danger: #dc2626;
+
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-bg: #ffffff;
+  --color-border: #e2e8f0;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  /* Font */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+
+  /* Button tokens (semantic) */
+  --button-primary-bg: var(--color-primary);
+  --button-primary-bg-hover: var(--color-primary-hover);
+  --button-primary-fg: #ffffff;
+  --button-primary-ring: var(--color-primary);
+
+  --button-secondary-bg: #f1f5f9;
+  --button-secondary-bg-hover: #e2e8f0;
+  --button-secondary-fg: var(--color-text);
+  --button-secondary-ring: #94a3b8;
+
+  --button-ghost-bg: transparent;
+  --button-ghost-bg-hover: #f1f5f9;
+  --button-ghost-fg: var(--color-text);
+  --button-ghost-ring: #94a3b8;
+
+  --button-danger-bg: var(--color-danger);
+  --button-danger-bg-hover: #b91c1c;
+  --button-danger-fg: #ffffff;
+  --button-danger-ring: var(--color-danger);
+
+  /* Button sizing tokens */
+  --button-h-sm: 32px;
+  --button-h-md: 40px;
+  --button-h-lg: 48px;
+
+  --button-px-sm: 12px;
+  --button-px-md: 16px;
+  --button-px-lg: 20px;
+
+  --button-radius: var(--radius-md);
+}

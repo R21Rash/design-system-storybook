@@ -1,4 +1,5 @@
 import React from "react";
+import "@/design-system/foundations/tokens.css";
 
 type ButtonProps = {
   children: React.ReactNode;
@@ -15,24 +16,24 @@ type ButtonProps = {
 };
 
 const base =
-  "inline-flex items-center justify-center rounded-md font-medium transition " +
-  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 " +
+  "inline-flex items-center justify-center rounded-[var(--button-radius)] font-medium transition " +
+  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-bg)] " +
   "disabled:opacity-50 disabled:cursor-not-allowed";
 
 const variantStyles = {
   primary:
-    "bg-blue-600 text-white hover:bg-blue-700 focus-visible:ring-blue-600",
+    "bg-[var(--button-primary-bg)] text-[var(--button-primary-fg)] hover:bg-[var(--button-primary-bg-hover)] focus-visible:ring-[var(--button-primary-ring)]",
   secondary:
-    "bg-gray-100 text-gray-900 hover:bg-gray-200 focus-visible:ring-gray-400",
+    "bg-[var(--button-secondary-bg)] text-[var(--button-secondary-fg)] hover:bg-[var(--button-secondary-bg-hover)] focus-visible:ring-[var(--button-secondary-ring)]",
   ghost:
-    "bg-transparent text-gray-900 hover:bg-gray-100 focus-visible:ring-gray-400",
-  danger: "bg-red-600 text-white hover:bg-red-700 focus-visible:ring-red-600",
+    "bg-[var(--button-ghost-bg)] text-[var(--button-ghost-fg)] hover:bg-[var(--button-ghost-bg-hover)] focus-visible:ring-[var(--button-ghost-ring)]",
+  danger:
+    "bg-[var(--button-danger-bg)] text-[var(--button-danger-fg)] hover:bg-[var(--button-danger-bg-hover)] focus-visible:ring-[var(--button-danger-ring)]",
 };
-
 const sizeStyles = {
-  sm: "h-8 px-3 text-sm",
-  md: "h-10 px-4 text-sm",
-  lg: "h-12 px-5 text-base",
+  sm: "h-[var(--button-h-sm)] px-[var(--button-px-sm)] text-sm",
+  md: "h-[var(--button-h-md)] px-[var(--button-px-md)] text-sm",
+  lg: "h-[var(--button-h-lg)] px-[var(--button-px-lg)] text-base",
 };
 
 export const Button = ({
@@ -82,7 +83,7 @@ export const Button = ({
         <span className="mr-2 shrink-0">{leftIcon}</span>
       ) : null}
 
-      <span>{children}</span>
+      {children ? <span>{children}</span> : null}
 
       {!loading && rightIcon ? (
         <span className="ml-2 shrink-0">{rightIcon}</span>

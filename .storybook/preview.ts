@@ -1,5 +1,6 @@
 import type { Preview } from "@storybook/nextjs-vite";
 import "../src/styles/globals.css";
+import "../src/design-system/foundations"; // Ensure design tokens are loaded
 
 const preview: Preview = {
   parameters: {
